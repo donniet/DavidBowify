@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Bowify — add David Bowie to any photo</title>
+  <meta name="description" content="Add David Bowie to any photo. Runs entirely on your device.">
+  <meta name="theme-color" content="#0d0b12">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M18 1 6 18h8l-4 13 16-19h-9l5-11z' fill='%23e3342f'/></svg>">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="modulepreload" href="js/app.js">
+</head>
+<body>
+  <header>
+    <h1><span class="bolt" aria-hidden="true"></span>Bowify</h1>
+    <p class="tag">Add David Bowie to any photo.</p>
+  </header>
+
+  <main>
+    <section id="stage" aria-live="polite">
+      <div id="empty">
+        <p>Pick a photo. Bowie picks where he stands.</p>
+      </div>
+      <canvas id="canvas" aria-label="Your photo with David Bowie added"></canvas>
+      <div id="busy" hidden><span></span></div>
+    </section>
+
+    <p id="credit" class="credit"></p>
+
+    <div id="actions">
+      <button id="pick" class="cta" type="button">Choose a photo</button>
+      <input id="file" type="file" accept="image/*" hidden>
+      <div id="progress" role="progressbar" aria-label="Downloading the scene model" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+        <div class="bar"></div>
+      </div>
+      <p id="status">Tuning in to Bowie-vision…</p>
+    </div>
+
+    <div id="tools" hidden>
+      <button id="again" type="button">Try again</button>
+      <button id="save" type="button">Save</button>
+      <button id="restart" type="button" class="ghost">New photo</button>
+      <p class="hint">Drag Bowie to move him · pinch or scroll to resize</p>
+    </div>
+  </main>
+
+  <footer>
+    <p class="private"><strong>Runs entirely on your device.</strong> Your photo is never uploaded anywhere.
+      <span class="dim">Processing: <span id="backend">loading…</span></span></p>
+    <p><button id="credits-btn" type="button" class="link">Image credits</button> ·
+      <a id="source-link" href="https://github.com/donniet/DavidBowify" target="_blank" rel="noopener">Source on GitHub</a></p>
+    <p class="dim">Made with <a href="https://claude.com/claude-code" target="_blank" rel="noopener">Claude</a>.</p>
+    <a class="qr" href="https://difficult-tech.com/davidbowify/">
+      <img src="assets/qr-davidbowify.svg" width="96" height="96" alt="QR code for difficult-tech.com/davidbowify">
+      <span>Scan to Bowify on your phone<br><small>difficult-tech.com/davidbowify</small></span>
+    </a>
+  </footer>
+
+  <dialog id="credits">
+    <form method="dialog"><button class="close" data-close aria-label="Close">×</button></form>
+    <h2>Credits</h2>
+    <p>Photographs of David Bowie come from the official gallery at
+      <a href="https://www.davidbowie.com/full-gallery" target="_blank" rel="noopener">davidbowie.com/full-gallery</a>
+      and remain the property of their respective rights holders. Backgrounds were removed for this app.
+      Photographers are named where the source identifies them.</p>
+    <ul id="credit-list"></ul>
+    <h3>Software &amp; models</h3>
+    <ul class="plain">
+      <li><a href="https://github.com/DepthAnything/Depth-Anything-V2" target="_blank" rel="noopener">Depth Anything V2 Small</a> (Apache-2.0), via the
+        <a href="https://huggingface.co/onnx-community/depth-anything-v2-small" target="_blank" rel="noopener">onnx-community</a> ONNX export</li>
+      <li><a href="https://onnxruntime.ai/" target="_blank" rel="noopener">ONNX Runtime Web</a> (MIT)</li>
+      <li>Cutouts made with <a href="https://github.com/danielgatis/rembg" target="_blank" rel="noopener">rembg</a> (MIT)</li>
+    </ul>
+    <p class="dim">Bowify is an unofficial fan project, not affiliated with the David Bowie estate.
+      <a href="https://github.com/donniet/DavidBowify" target="_blank" rel="noopener">source code</a>.</p>
+  </dialog>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,330 @@
+{
+  "images": [
+    {
+      "id": "1973_mime_sit",
+      "src": "assets/bowie/1973_mime_sit.webp",
+      "width": 192,
+      "height": 587,
+      "pose": "stand",
+      "year": 1973,
+      "anchors": {
+        "head": [
+          0.4335,
+          0.0689
+        ],
+        "base": [
+          0.4547,
+          1.0
+        ],
+        "cropped_bottom": false
+      },
+      "credit": {
+        "photographer": "Masayoshi Sukita",
+        "source_url": "https://images.squarespace-cdn.com/content/v1/5a70fa14e45a7c7dd2fadad0/1519503113068-FT1VVR6VQ4XA29510HM2/1973_sukita_mime_sit_600h.jpg",
+        "source_page": "https://www.davidbowie.com/full-gallery",
+        "license": "\u00a9 respective rights holders; used with attribution via davidbowie.com"
+      }
+    },
+    {
+      "id": "1980_clown",
+      "src": "assets/bowie/1980_clown.webp",
+      "width": 241,
+      "height": 592,
+      "pose": "stand",
+      "year": 1980,
+      "anchors": {
+        "head": [
+          0.4528,
+          0.0751
+        ],
+        "base": [
+          0.4018,
+          1.0
+        ],
+        "cropped_bottom": false
+      },
+      "credit": {
+        "photographer": null,
+        "source_url": "https://images.squarespace-cdn.com/content/v1/5a70fa14e45a7c7dd2fadad0/1519503117792-K2D1HZFQOSVS9W5HPZUH/1980_cross_leg_clown_600h.jpg",
+        "source_page": "https://www.davidbowie.com/full-gallery",
+        "license": "\u00a9 respective rights holders; used with attribution via davidbowie.com"
+      }
+    },
+    {
+      "id": "1976_carpet",
+      "src": "assets/bowie/1976_carpet.webp",
+      "width": 319,
+      "height": 592,
+      "pose": "stand",
+      "year": 1976,
+      "anchors": {
+        "head": [
+          0.5653,
+          0.0838
+        ],
+        "base": [
+          0.7533,
+          1.0
+        ],
+        "cropped_bottom": false
+      },
+      "credit": {
+        "photographer": null,
+        "source_url": "https://images.squarespace-cdn.com/content/v1/5a70fa14e45a7c7dd2fadad0/1519503117473-EG0NJXBYVA6FY32FDCB7/1976_twd_carpet_600h.jpg",
+        "source_page": "https://www.davidbowie.com/full-gallery",
+        "license": "\u00a9 respective rights holders; used with attribution via davidbowie.com"
+      }
+    },
+    {
+      "id": "1972_stool",
+      "src": "assets/bowie/1972_stool.webp",
+      "width": 355,
+      "height": 593,
+      "pose": "stand",
+      "year": 1972,
+      "anchors": {
+        "head": [
+          0.3917,
+          0.0675
+        ],
+        "base": [
+          0.8977,
+          1.0
+        ],
+        "cropped_bottom": false
+      },
+      "credit": {
+        "photographer": "Brian Ward",
+        "source_url": "https://images.squarespace-cdn.com/content/v1/5a70fa14e45a7c7dd2fadad0/1519503110126-IL1VZ45ZCDF3AUWNI165/1972_ward_sigggy_stool_600h.jpg",
+        "source_page": "https://www.davidbowie.com/full-gallery",
+        "license": "\u00a9 respective rights holders; used with attribution via davidbowie.com"
+      }
+    },
+    {
+      "id": "1972_white_squat",
+      "src": "assets/bowie/1972_white_squat.webp",
+      "width": 223,
+      "height": 538,
+      "pose": "crouch",
+      "year": 1972,
+      "anchors": {
+        "head": [
+          0.3115,
+          0.0699
+        ],
+        "base": [
+          0.4849,
+          1.0
+        ],
+        "cropped_bottom": false
+      },
+      "credit": {
+        "photographer": "Masayoshi Sukita",
+        "source_url": "https://images.squarespace-cdn.com/content/v1/5a70fa14e45a7c7dd2fadad0/1519503109878-587DU4MOJXB59JSIO61P/1972_sukita_white_sqat_600h.jpg",
+        "source_page": "https://www.davidbowie.com/full-gallery",
+        "license": "\u00a9 respective rights holders; used with attribution via davidbowie.com"
+      }
+    },
+    {
+      "id": "1973_tiger",
+      "src": "assets/bowie/1973_tiger.webp",
+      "width": 413,
+      "height": 489,
+      "pose": "crouch",
+      "year": 1973,
+      "anchors": {
+        "head": [
+          0.502,
+          0.0718
+        ],
+        "base": [
+          0.1657,
+          1.0
+        ],
+        "cropped_bottom": false
+      },
+      "credit": {
+        "photographer": "Masayoshi Sukita",
+        "source_url": "https://images.squarespace-cdn.com/content/v1/5a70fa14e45a7c7dd2fadad0/1519503113165-M34QIP72QYUYTSXBDCMY/1973_sukita_tiger_woolen_600h.jpg",
+        "source_page": "https://www.davidbowie.com/full-gallery",
+        "license": "\u00a9 respective rights holders; used with attribution via davidbowie.com"
+      }
+    },
+    {
+      "id": "1972_feather",
+      "src": "assets/bowie/1972_feather.webp",
+      "width": 400,
+      "height": 598,
+      "pose": "bust",
+      "year": 1972,
+      "anchors": {
+        "head": [
+          0.5899,
+          0.0707
+        ],
+        "base": [
+          0.3617,
+          1.0
+        ],
+        "cropped_bottom": true
+      },
+      "credit": {
+        "photographer": null,
+        "source_url": "https://images.squarespace-cdn.com/content/v1/5a70fa14e45a7c7dd2fadad0/1519503109527-PMFTGRAK4VZ5ISM5JC6H/1972_feather_necklace_600h.jpg",
+        "source_page": "https://www.davidbowie.com/full-gallery",
+        "license": "\u00a9 respective rights holders; used with attribution via davidbowie.com"
+      }
+    },
+    {
+      "id": "1971_sphinx",
+      "src": "assets/bowie/1971_sphinx.webp",
+      "width": 362,
+      "height": 563,
+      "pose": "bust",
+      "year": 1971,
+      "anchors": {
+        "head": [
+          0.5039,
+          0.0782
+        ],
+        "base": [
+          0.5438,
+          1.0
+        ],
+        "cropped_bottom": true
+      },
+      "credit": {
+        "photographer": "Brian Ward",
+        "source_url": "https://images.squarespace-cdn.com/content/v1/5a70fa14e45a7c7dd2fadad0/1519503109327-88ZJ67XHSSCBP5Y6V2O2/1971_ward_sphinx_600h.jpg",
+        "source_page": "https://www.davidbowie.com/full-gallery",
+        "license": "\u00a9 respective rights holders; used with attribution via davidbowie.com"
+      }
+    },
+    {
+      "id": "1975_soul_train",
+      "src": "assets/bowie/1975_soul_train.webp",
+      "width": 376,
+      "height": 593,
+      "pose": "bust",
+      "year": 1975,
+      "anchors": {
+        "head": [
+          0.5474,
+          0.0723
+        ],
+        "base": [
+          0.4985,
+          1.0
+        ],
+        "cropped_bottom": true
+      },
+      "credit": {
+        "photographer": null,
+        "source_url": "https://images.squarespace-cdn.com/content/v1/5a70fa14e45a7c7dd2fadad0/1519503114651-QRPYB6Q4SQ4MCIP94YHY/1975_soul_train_600h.jpg",
+        "source_page": "https://www.davidbowie.com/full-gallery",
+        "license": "\u00a9 respective rights holders; used with attribution via davidbowie.com"
+      }
+    },
+    {
+      "id": "1975_grammy",
+      "src": "assets/bowie/1975_grammy.webp",
+      "width": 450,
+      "height": 578,
+      "pose": "bust",
+      "year": 1975,
+      "anchors": {
+        "head": [
+          0.5138,
+          0.0721
+        ],
+        "base": [
+          0.4989,
+          1.0
+        ],
+        "cropped_bottom": true
+      },
+      "credit": {
+        "photographer": null,
+        "source_url": "https://images.squarespace-cdn.com/content/v1/5a70fa14e45a7c7dd2fadad0/1519503113915-CM11U9ALUSZ1DC662563/1975_grammy_close_up_600h.jpg",
+        "source_page": "https://www.davidbowie.com/full-gallery",
+        "license": "\u00a9 respective rights holders; used with attribution via davidbowie.com"
+      }
+    },
+    {
+      "id": "1976_grin",
+      "src": "assets/bowie/1976_grin.webp",
+      "width": 429,
+      "height": 590,
+      "pose": "bust",
+      "year": 1976,
+      "anchors": {
+        "head": [
+          0.4791,
+          0.0745
+        ],
+        "base": [
+          0.5019,
+          1.0
+        ],
+        "cropped_bottom": true
+      },
+      "credit": {
+        "photographer": null,
+        "source_url": "https://images.squarespace-cdn.com/content/v1/5a70fa14e45a7c7dd2fadad0/1519503115862-W1PHH13HRNKUZN0480WL/1976_duke_grin_600h.jpg",
+        "source_page": "https://www.davidbowie.com/full-gallery",
+        "license": "\u00a9 respective rights holders; used with attribution via davidbowie.com"
+      }
+    },
+    {
+      "id": "1969_grandad",
+      "src": "assets/bowie/1969_grandad.webp",
+      "width": 416,
+      "height": 575,
+      "pose": "bust",
+      "year": 1969,
+      "anchors": {
+        "head": [
+          0.5028,
+          0.073
+        ],
+        "base": [
+          0.4772,
+          1.0
+        ],
+        "cropped_bottom": true
+      },
+      "credit": {
+        "photographer": null,
+        "source_url": "https://images.squarespace-cdn.com/content/v1/5a70fa14e45a7c7dd2fadad0/1519503108168-LXDV8UUK4A847DKT9IWH/1969_blue_grandad_600h.jpg",
+        "source_page": "https://www.davidbowie.com/full-gallery",
+        "license": "\u00a9 respective rights holders; used with attribution via davidbowie.com"
+      }
+    },
+    {
+      "id": "1973_scottish",
+      "src": "assets/bowie/1973_scottish.webp",
+      "width": 450,
+      "height": 600,
+      "pose": "bust",
+      "year": 1973,
+      "anchors": {
+        "head": [
+          0.4556,
+          0.0631
+        ],
+        "base": [
+          0.4898,
+          1.0
+        ],
+        "cropped_bottom": true
+      },
+      "credit": {
+        "photographer": "Mick Rock",
+        "source_url": "https://images.squarespace-cdn.com/content/v1/5a70fa14e45a7c7dd2fadad0/1519503113027-EIUJ1LJD8HV4HEUXLM6J/1973_rock_scotish_field_600h.jpg",
+        "source_page": "https://www.davidbowie.com/full-gallery",
+        "license": "\u00a9 respective rights holders; used with attribution via davidbowie.com"
+      }
+    }
+  ],
+  "generated_with": "rembg/isnet-general-use"
+}

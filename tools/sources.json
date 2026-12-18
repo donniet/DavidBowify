@@ -1,0 +1,20 @@
+{
+  "_comment": "Hand-curated Bowie source images. 'file' is the image filename on the gallery page (the script resolves its full URL), or give 'url' directly for other sources. pose: stand | crouch | bust. 'photographer' only where the source identifies one (here via its filename) - never guess. Prefer public-domain / CC sources when available and set 'license' accordingly.",
+  "gallery_page": "https://www.davidbowie.com/full-gallery",
+  "default_license": "© respective rights holders; used with attribution via davidbowie.com",
+  "images": [
+    { "id": "1973_mime_sit",    "pose": "stand",  "year": 1973, "photographer": "Masayoshi Sukita", "file": "1973_sukita_mime_sit_600h.jpg" },
+    { "id": "1980_clown",       "pose": "stand",  "year": 1980, "photographer": null,               "file": "1980_cross_leg_clown_600h.jpg" },
+    { "id": "1976_carpet",      "pose": "stand",  "year": 1976, "photographer": null,               "file": "1976_twd_carpet_600h.jpg" },
+    { "id": "1972_stool",       "pose": "stand",  "year": 1972, "photographer": "Brian Ward",       "file": "1972_ward_sigggy_stool_600h.jpg" },
+    { "id": "1972_white_squat", "pose": "crouch", "year": 1972, "photographer": "Masayoshi Sukita", "file": "1972_sukita_white_sqat_600h.jpg" },
+    { "id": "1973_tiger",       "pose": "crouch", "year": 1973, "photographer": "Masayoshi Sukita", "file": "1973_sukita_tiger_woolen_600h.jpg" },
+    { "id": "1972_feather",     "pose": "bust",   "year": 1972, "photographer": null,               "file": "1972_feather_necklace_600h.jpg" },
+    { "id": "1971_sphinx",      "pose": "bust",   "year": 1971, "photographer": "Brian Ward",       "file": "1971_ward_sphinx_600h.jpg" },
+    { "id": "1975_soul_train",  "pose": "bust",   "year": 1975, "photographer": null,               "file": "1975_soul_train_600h.jpg" },
+    { "id": "1975_grammy",      "pose": "bust",   "year": 1975, "photographer": null,               "file": "1975_grammy_close_up_600h.jpg" },
+    { "id": "1976_grin",        "pose": "bust",   "year": 1976, "photographer": null,               "file": "1976_duke_grin_600h.jpg" },
+    { "id": "1969_grandad",     "pose": "bust",   "year": 1969, "photographer": null,               "file": "1969_blue_grandad_600h.jpg" },
+    { "id": "1973_scottish",    "pose": "bust",   "year": 1973, "photographer": "Mick Rock",        "file": "1973_rock_scotish_field_600h.jpg" }
+  ]
+}
